@@ -1,7 +1,8 @@
 .scroll-to-top {
   position: fixed;
   right: var(--gutter);
-  bottom: calc(var(--gutter) + var(--mobile-cta-height, 0px));
+  /* Stacked above the GoHighLevel chat bubble (60px + 20px offset). */
+  bottom: calc(var(--gutter) + 72px + var(--mobile-cta-height, 0px));
   z-index: 800;
   display: flex;
   align-items: center;
@@ -44,7 +45,7 @@
 @media (max-width: 1023px) {
   .scroll-to-top {
     right: calc(var(--gutter) / 2);
-    bottom: calc(var(--gutter) / 2 + var(--mobile-cta-height, 0px));
+    bottom: calc(var(--gutter) / 2 + 76px + var(--mobile-cta-height, 0px));
     width: 44px;
     height: 44px;
     font-size: 1.25rem;
