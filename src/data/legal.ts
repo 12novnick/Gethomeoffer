@@ -135,7 +135,7 @@ export const PRIVACY_POLICY: LegalDocument = {
       title: 'Contact us',
       guidance: 'How to reach Get Home Offer with privacy questions or requests.',
       body: [
-        "If you have questions about this Privacy Policy or want to make a privacy request, contact us by email at info@gethomeoffer.com, by phone at (608) 706-0507, or by mail at Get Home Offer, 1723 Waldorf Blvd, Apt. 401, Madison, WI 53719.",
+        "If you have questions about this Privacy Policy or want to make a privacy request, contact us by email at info@gethomeoffer.com, by phone at 608-706-0507, or by mail at Get Home Offer, 1723 Waldorf Blvd, Apt. 401, Madison, WI 53719.",
       ],
     },
   ],
@@ -211,7 +211,7 @@ export const TERMS: LegalDocument = {
         "Get Home Offer text messages. If you check the SMS consent box on our form, you agree to receive text messages from Get Home Offer at the number you provided about your request, your property, offers to buy it, and follow-up and marketing messages. Messages may be sent using automated technology. Consent is not a condition of selling your property or of any purchase.",
         "Message frequency varies. Message and data rates may apply. Check your mobile plan for details.",
         "To stop receiving messages, reply STOP to any message. You will receive one message confirming that you have been unsubscribed, and no further messages after that. To start again, reply START or submit our form again.",
-        "For help, reply HELP or contact us at info@gethomeoffer.com or (608) 706-0507.",
+        "For help, reply HELP or contact us at info@gethomeoffer.com or 608-706-0507.",
         "Wireless carriers are not liable for delayed or undelivered messages.",
         "For how we handle your information, including that we do not share mobile numbers or SMS opt-in data with third parties for marketing, see our Privacy Policy.",
       ],
@@ -274,7 +274,7 @@ export const TERMS: LegalDocument = {
       title: 'Contact us',
       guidance: 'How to reach Get Home Offer with questions about these terms.',
       body: [
-        "If you have questions about these Terms & Conditions or any other aspect of our business, contact us by email at info@gethomeoffer.com, by phone at (608) 706-0507, or by mail at Get Home Offer, 1723 Waldorf Blvd, Apt. 401, Madison, WI 53719.",
+        "If you have questions about these Terms & Conditions or any other aspect of our business, contact us by email at info@gethomeoffer.com, by phone at 608-706-0507, or by mail at Get Home Offer, 1723 Waldorf Blvd, Apt. 401, Madison, WI 53719.",
       ],
     },
   ],
