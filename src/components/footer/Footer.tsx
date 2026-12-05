@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { BUSINESS_ADDRESS, COMPANY, SOCIAL_LINKS } from '../../data/company';
+import { COMPANY, SOCIAL_LINKS } from '../../data/company';
 import { AGENT_PATH, CASH_PATH, FOOTER_EXTRA_ITEMS, LEGAL_ITEMS, NAV_ITEMS } from '../../lib/site';
 import './Footer.css';
 
@@ -57,11 +57,6 @@ export function Footer() {
             <address className="site-footer__contact">
               {COMPANY.phone && <a href={`tel:${COMPANY.phone.replace(/[^d+]/g, '')}`}>{COMPANY.phone}</a>}
               {COMPANY.email && <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>}
-              <span>
-                {BUSINESS_ADDRESS.streetAddress}
-                <br />
-                {BUSINESS_ADDRESS.addressLocality}, {BUSINESS_ADDRESS.addressRegion} {BUSINESS_ADDRESS.postalCode}
-              </span>
             </address>
           </div>
         </div>

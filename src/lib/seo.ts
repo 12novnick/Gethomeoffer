@@ -1,5 +1,5 @@
 import type { MetaDescriptor } from 'react-router';
-import { BUSINESS_ADDRESS, COMPANY, SOCIAL_LINKS } from '../data/company';
+import { COMPANY, SOCIAL_LINKS } from '../data/company';
 
 // Production origin used for canonical URLs, Open Graph and the sitemap.
 export const SITE_URL = 'https://gethomeoffer.com';
@@ -32,7 +32,6 @@ const BUSINESS = {
   logo: `${SITE_URL}/images/logo.png`,
   image: DEFAULT_OG_IMAGE.url,
   ...(COMPANY.phone && { telephone: COMPANY.phone }),
-  address: { '@type': 'PostalAddress', ...BUSINESS_ADDRESS },
   ...(COMPANY.email && { email: COMPANY.email }),
   foundingDate: '2026',
   founder: { '@type': 'Person', name: 'Nicolas Vera', jobTitle: 'Founder and CEO' },
